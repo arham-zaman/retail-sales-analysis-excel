@@ -96,7 +96,6 @@ The dashboard includes:
 - Return Analysis
 
 ## 📉 Interactive Dashboard
-
 ![Retail Sales Dashboard](dashboard.png)
 
 ---
